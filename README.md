@@ -34,6 +34,4 @@ npm run dev
 | Username | Password |
 |---|---|
 | Tobias | hunter12 |
-| Sventheman | sven123 |
-| Fiethegirl | fie123 |
-| bodildhansen | bodild123 |
+
